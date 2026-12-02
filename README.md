@@ -2,15 +2,9 @@
 
 Newsflux is a full-stack web application that provides news, weather, cryptocurrency, currency exchange rates, and space-related data. It uses a React + Vite frontend and a Flask backend, all served from a single host.
 
----
+**Live:** https://news-flux-krxg.onrender.com
 
-![Newsflux Homepage](images/home.png)
-
----
-
-## Live Demo
-
-[Click here to visit Newsflux](https://news-flux-krxg.onrender.com/)
+![The Newsflux Daily Dashboard: a 5-day weather forecast for Madrid, top currency rates, the top 5 cryptocurrencies with prices, top news headlines, and NASA's astronomy picture of the day](images/home.png)
 
 ---
 
